@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завантаження файлу</title>
+</head>
+<body>
+
+<h2>Завантаж текстовий файл</h2>
+
+<form method="post" enctype="multipart/form-data">
+    <input type="file" name="user_file">
+    <input type="submit" value="Завантажити">
+</form>
+
+{% if message %}
+    <p><b>{{ message }}</b></p>
+{% endif %}
+
+{% if content %}
+    <h3>Вміст файлу:</h3>
+    <pre>{{ content }}</pre>
+{% endif %}
+
+</body>
+</html>
